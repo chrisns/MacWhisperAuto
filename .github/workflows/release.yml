@@ -26,7 +26,7 @@ jobs:
 
       - name: Generate version
         id: version
-        uses: lukaszraczylo/semver-generator@ee702763c56a8cf3efec7066bbbcf85689329e83 # v1
+        uses: lukaszraczylo/semver-generator@dac5878cd9137257a66a23c84d51d51563e182d5 # v1
         with:
           config_file: semver.yaml
           repository_local: true
